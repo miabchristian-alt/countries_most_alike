@@ -92,8 +92,9 @@ The results can help identify countries with similar characteristics for further
 The analysis uses one dataset, six selected indicators, and a chosen number of clusters. Correlation between indicators can affect the groupings even after scaling. Future work could compare multiple years, investigate alternative numbers of clusters, or examine other economic indicators such as inequality.
 
 ## Project Resources
-- [Jupyter Notebook]([insert-notebook-URL](https://github.com/miabchristian-alt/countries_most_alike/blob/main/Final_Program_and_Analysis.ipynb))
-- [Original Project](insert-original-project-URL)
-- [Data Source]([insert-data-source-URL](https://github.com/miabchristian-alt/countries_most_alike/blob/main/world_happiness_data.csv))
+- [Jupyter Notebook](https://github.com/miabchristian-alt/countries_most_alike/blob/main/Final_Program_and_Analysis.ipynb)
+- **Original Project:** Which Countries Are Most Alike, and Who Decides? — ECON 3015A classroom project and provided starter notebook.
+- [Data](https://github.com/miabchristian-alt/countries_most_alike/blob/main/world_happiness_data.csv)
+
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
