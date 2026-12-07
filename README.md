@@ -94,6 +94,6 @@ The analysis uses one dataset, six selected indicators, and a chosen number of c
 ## Project Resources
 - [Jupyter Notebook]([insert-notebook-URL](https://github.com/miabchristian-alt/countries_most_alike/blob/main/Final_Program_and_Analysis.ipynb))
 - [Original Project](insert-original-project-URL)
-- [Data Source](insert-data-source-URL)
+- [Data Source]([insert-data-source-URL](https://github.com/miabchristian-alt/countries_most_alike/blob/main/world_happiness_data.csv))
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
