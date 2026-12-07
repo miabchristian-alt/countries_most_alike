@@ -93,7 +93,7 @@ The analysis uses one dataset, six selected indicators, and a chosen number of c
 
 ## Project Resources
 - [Jupyter Notebook](https://github.com/miabchristian-alt/countries_most_alike/blob/main/Final_Program_and_Analysis.ipynb)
-- **Original Project:** Which Countries Are Most Alike, and Who Decides? — ECON 3015A classroom project and provided starter notebook.
+- **Original Project:** Which Countries Are Most Alike, and Who Decides? — ECON 3015A project and provided starter notebook.
 - [Data](https://github.com/miabchristian-alt/countries_most_alike/blob/main/world_happiness_data.csv)
 
 This project was completed as part of ECON 3015A
