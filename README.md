@@ -6,7 +6,7 @@ Cal Poly | Fall 2026
 
 Since countries are grouped into developed, developing, and high and low income, it’s hard to determine the differences between countries. Two countries could be similar based on income but differ in so many other ways economically and socially. I wanted to see how the variables we use affect the grouping of countries.
 ## Data and Methodology
-The data come from the World Happiness Report. The baseline contains 156 countries and six indicators:
+The data came from the World Happiness Report. The baseline contains 156 countries and six indicators:
 
 - GDP per capita
 - Social support
